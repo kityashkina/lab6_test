@@ -12,11 +12,6 @@ namespace MathTaskClassLibrary
         {
             return a * b;
         }
-
-        public double VolumeCylinder(double r, double h)
-        {
-            return Math.PI * r * r * h;
-        }
     }
 }
   
