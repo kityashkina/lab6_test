@@ -12,6 +12,11 @@ namespace MathTaskClassLibrary
         {
             return a * b;
         }
+        //для цилиндра (задание2)
+        public double VolumeCylinder(double r, double h)
+        {
+            return Math.PI * r * r * h;
+        }
     }
 }
   

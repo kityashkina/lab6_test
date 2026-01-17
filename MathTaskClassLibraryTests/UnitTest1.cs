@@ -19,5 +19,18 @@ namespace MathTaskClassLibraryTests
 
             Assert.AreEqual(expected, actual);
         }
+
+        [TestMethod]
+        public void VolumeCylinder_3and5_45returned()
+        {
+            double r = 3;
+            double h = 5;
+            double expected = 45 * Math.PI;
+
+            Geometry g = new Geometry();
+            double actual = g.VolumeCylinder(r, h);
+
+            Assert.AreEqual(expected, actual);
+        }
     }
 }
